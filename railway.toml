@@ -1,0 +1,8 @@
+[build]
+buildCommand = "npm run build"
+
+[deploy]
+startCommand = "npm run start"
+
+# Configure a separate Railway Cron service with schedule `0 8 * * *` and TZ=America/Sao_Paulo
+# that runs the reconciliation command. Railway Cron does not support application-local schedules.
